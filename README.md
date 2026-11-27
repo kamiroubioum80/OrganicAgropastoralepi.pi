@@ -1,5 +1,5 @@
 
-# OrganicAgropastoralepi.pi 🌱
+# organicagropastoralepi.pi 🌱
 
 > Marketplace agro-pastorale biologique intégrée à Pi Network
 
@@ -9,7 +9,7 @@
 
 ## 📋 Description
 
-**OrganicAgropastoralepi.pi (OAPPi)** est une application Pi Network dédiée à l'agriculture et à l'élevage biologiques. L'application connecte les producteurs locaux de produits agro-pastoraux biologiques aux consommateurs via une marketplace digitale simple et sécurisée.
+**organicagropastoralepi.pi (OAPPi)** est une application Pi Network dédiée à l'agriculture et à l'élevage biologiques. L'application connecte les producteurs locaux de produits agro-pastoraux biologiques aux consommateurs via une marketplace digitale simple et sécurisée.
 
 ### 🎯 Mission
 
@@ -155,7 +155,7 @@ organicagropastoralepi/
 ## 📧 Contact
 
 **Email**: kamiroubioum98@gmail.com  
-**Application**: OrganicAgropastoralepi.pi  
+**Application**: organicagropastoralepi.pi  
 **Website**: https://organicagropasto1207.pinet.com
 
 ## 📜 Licence
@@ -172,4 +172,4 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 **Fait avec ❤️ pour une agriculture durable et un commerce équitable**
 
-*OrganicAgropastoralepi.pi - Connecter la nature au futur*
+*organicagropastoralepi.pi - Connecter la nature au futur*
